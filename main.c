@@ -142,6 +142,7 @@ void menue(void) {
                 printf("Der verschlüsselte Text lautet: \n");
                 printf("%s", text);
                 printf("\n");
+                printf("Entschlüsseln mit k=%d \n", 26 - k);
                 break;
 
             case 42:
