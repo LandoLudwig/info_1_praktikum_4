@@ -39,6 +39,7 @@ void notengen(double noten[], int n, int streng) {
             for (int i = 0; i < n; i++) {
                 noten[i] = noten_choice[rand() % anzahl];
             }
+            }
             break;
         case 3:
             for (int i = 0; i < n; i++) {
