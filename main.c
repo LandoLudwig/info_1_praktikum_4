@@ -168,6 +168,7 @@ void menue(void) {
                         printf("Lasse nur Noten der Form x.0 zu!\n");
                         break;
                     default:
+                        break;
 
                 }
                 array_status = EMPTY;
