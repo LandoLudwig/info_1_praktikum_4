@@ -193,9 +193,7 @@ void read_note(double *note, int streng) {
             printf("Nur Noten der Form x.0 akzeptiert.\n");
             continue;
             }
-
-
-
+        
         note_valid = 1;
     } while (note_valid != 1);
 }
