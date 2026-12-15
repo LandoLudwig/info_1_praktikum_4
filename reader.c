@@ -153,7 +153,7 @@ void read_space(void *variable, DataType type, double lower, double upper) {
                     *(int *)variable = wert;
                     continue;
                 }
-                printf("Bitte eine Zahl zwischen %d und %d eingeben.\n", lower, upper);
+                printf("Bitte eine Zahl zwischen %.0lf und %.0lf eingeben.\n", lower, upper);
             }while (ispace != 1);
             break;
         }
