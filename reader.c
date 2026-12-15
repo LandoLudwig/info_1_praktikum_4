@@ -150,7 +150,7 @@ void read_space(void *variable, DataType type, double lower, double upper) {
                 read_valid(&wert, type);
                 if (wert >= lower && wert <= upper) {
                     ispace = 1;
-                    *(int *)variable = wert;
+                    *(double *)variable = wert;
                     continue;
                 }
                 printf("Bitte eine Zahl zwischen %.0lf und %.0lf eingeben.\n", lower, upper);
