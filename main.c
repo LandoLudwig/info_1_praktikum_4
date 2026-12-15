@@ -20,6 +20,7 @@ void menue(void) {
                "1) Noten generieren       2) Noten eingeben           3) Minimum bestimmen    4) Maximum bestimmen \n "
                "5) Mittelwert bestimmen   6) Histogramm ausgeben      7) Noten sortieren      8) Binäre Suche\n "
                "9) Noten Volltest        10) Caesar-Verschlüsselung  11) Beenden\n");
+        
         read_valid(&menueitem, TYPE_INT);
 
         if (array_status == EMPTY &&
