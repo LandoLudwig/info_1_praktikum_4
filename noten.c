@@ -23,8 +23,8 @@ void notengen(double noten[], int n, int streng) {
         }
     }
 
-    if (streng == 2) {
-        double noten_choice[] = {
+        case 2:
+            double noten_choice[] = {
             1.0, 1.3, 1.7,
             2.0, 2.3, 2.7,
             3.0, 3.3, 3.7,
