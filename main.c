@@ -139,7 +139,7 @@ void menue(void) {
                 printf("Bitte den zu verschlüsselnden Text eingeben\n");
                 char text[100];
                 //read_ceasar(text);
-                read_valid(&text, TYPE_INT, sizeof(text)/8);
+                read_valid(text, TYPE_STRING, sizeof(text)/8);
                 verschluessele(text, k);
                 printf("Der verschlüsselte Text lautet: \n");
                 printf("%s", text);
