@@ -32,7 +32,7 @@ void menue(void) {
 
             case 1:
                 printf("Wie viele Noten sollen generiert werden? \n");
-                read_space(&n, TYPE_INT, 1, sizeof(noten));
+                read_space(&n, TYPE_INT, 1, sizeof(noten)/8);
                 notengen(noten, n, streng);
                 printf("Folgende Noten wurden generiert: \n");
                 noten_printer(noten, n, streng);
