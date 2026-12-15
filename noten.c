@@ -168,7 +168,7 @@ void noten_printer(const double noten[], int n, int streng) {
         printf(temp_text, noten[i]);
         if (i % 10 == 9) printf("\n");
     }
-    char temp_text_end[] = "%1.1lf\n";
-    temp_text[3] = temp_text[3];
-    printf(temp_text_end, noten[n-1]);
+    temp_text[6] = ' ';
+    printf(temp_text, noten[n-1]);
+    printf("\n");
 }
