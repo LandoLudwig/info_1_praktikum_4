@@ -34,15 +34,14 @@ void notengen(double noten[], int n, int streng) {
 
         int anzahl = sizeof(noten_choice) / sizeof(noten[0]);
 
-        for (int i = 0; i < n; i++) {
-            noten[i] = noten_choice[rand() % anzahl];
-        }
-    }
-
-    if (streng == 3) {
-        for (int i = 0; i < n; i++) {
-            noten[i] = 1.0 + floor(5.0 * (double) rand() / RAND_MAX);
-        }
+            for (int i = 0; i < n; i++) {
+                noten[i] = noten_choice[rand() % anzahl];
+            }
+            break;
+        case 3:
+            for (int i = 0; i < n; i++) {
+                noten[i] = 1.0 + floor(5.0 * (double) rand() / RAND_MAX);
+            }
     }
 }
 
