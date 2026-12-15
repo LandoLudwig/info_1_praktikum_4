@@ -11,11 +11,13 @@
 #include "reader.h"
 
 void notengen(double noten[], int n, int streng) {
-    if (streng == 0) {
-        for (int i = 0; i < n; i++) {
-            noten[i] = 1.0 + 4.0 * (double) rand() / RAND_MAX;
-        }
-    }
+
+    switch (streng) {
+        case 0:
+            for (int i = 0; i < n; i++) {
+                noten[i] = 1.0 + 4.0 * (double) rand() / RAND_MAX;
+            }
+            break;
 
         case 1:
             for (int i = 0; i < n; i++) {
