@@ -157,7 +157,7 @@ void menue(void) {
 
                 switch (streng) {
                     case 0:
-                        printf("Lasse Noten der Form x.xxxxxx zu!\n");
+                        printf("Lasse Noten der Form x.xxxxxxxxx zu!\n");
                         break;
                     case 1:
                         printf("Lasse nur Noten der Form x.x zu!\n");
