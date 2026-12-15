@@ -27,12 +27,12 @@ void notengen(double noten[], int n, int streng) {
 
         case 2: {
             double noten_choice[] = {
-            1.0, 1.3, 1.7,
-            2.0, 2.3, 2.7,
-            3.0, 3.3, 3.7,
-            4.0, 4.3, 4.7,
-            5.0
-            };
+                1.0, 1.3, 1.7,
+                2.0, 2.3, 2.7,
+                3.0, 3.3, 3.7,
+                4.0, 4.3, 4.7,
+                5.0
+                };
 
             int anzahl = sizeof(noten_choice) / sizeof(noten[0]);
 
