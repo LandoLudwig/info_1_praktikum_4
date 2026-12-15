@@ -30,7 +30,7 @@ void notengen(double noten[], int n, int streng) {
             3.0, 3.3, 3.7,
             4.0, 4.3, 4.7,
             5.0
-        };
+            };
 
         int anzahl = sizeof(noten_choice) / sizeof(noten[0]);
 
