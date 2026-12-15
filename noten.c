@@ -17,11 +17,11 @@ void notengen(double noten[], int n, int streng) {
         }
     }
 
-    if (streng == 1) {
-        for (int i = 0; i < n; i++) {
-            noten[i] = 1.0 + floor(41 * (double) rand() / RAND_MAX) / 10 ;
-        }
-    }
+        case 1:
+            for (int i = 0; i < n; i++) {
+                noten[i] = 1.0 + floor(41 * (double) rand() / RAND_MAX) / 10 ;
+            }
+            break;
 
         case 2:
             double noten_choice[] = {
