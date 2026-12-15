@@ -1,5 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
+#include <string.h>
 #include <time.h>
 
 #include "reader.h"
@@ -33,7 +34,7 @@ void menue(void) {
 
             case 1:
                 printf("Wie viele Noten sollen generiert werden? \n");
-                read_space(&n, TYPE_INT, 1, sizeof(noten)/8);
+                read_space(&n, TYPE_INT, 1, sizeof(noten)/sizeof(noten[0]));
                 notengen(noten, n, streng);
                 printf("Folgende Noten wurden generiert: \n");
                 noten_printer(noten, n, streng);
@@ -42,7 +43,7 @@ void menue(void) {
 
             case 2:
                 printf("Wie viele Noten wollen Sie eingeben? \n");
-                read_space(&n, TYPE_INT, 1, sizeof(noten)/8);
+                read_space(&n, TYPE_INT, 1, sizeof(noten)/sizeof(noten[0]));
                 notenread(noten, n, streng);
                 printf("Folgende Noten wurden eingegeben: \n");
                 noten_printer(noten, n, streng);
@@ -139,7 +140,7 @@ void menue(void) {
                 printf("Bitte den zu verschlüsselnden Text eingeben\n");
                 char text[100];
                 //read_ceasar(text);
-                read_valid(text, TYPE_STRING, sizeof(text)/8);
+                read_valid(text, TYPE_STRING, sizeof(text));
                 verschluessele(text, k);
                 printf("Der verschlüsselte Text lautet: \n");
                 printf("%s", text);
