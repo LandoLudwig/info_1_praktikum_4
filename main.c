@@ -42,7 +42,7 @@ void menue(void) {
 
             case 2:
                 printf("Wie viele Noten wollen Sie eingeben? \n");
-                read_space(&n, TYPE_INT, 1, sizeof(noten));
+                read_space(&n, TYPE_INT, 1, sizeof(noten)/8);
                 notenread(noten, n, streng);
                 printf("Folgende Noten wurden eingegeben: \n");
                 noten_printer(noten, n, streng);
