@@ -23,7 +23,7 @@ void menue(void) {
         read_valid(&menueitem, TYPE_INT);
 
         if (array_status == EMPTY &&
-            !(menueitem == 1 || menueitem == 2 || menueitem == 9|| menueitem == 10 || menueitem == 11 || menueitem == 42)) {
+            (menueitem > 2 && menueitem < 9)) {
             printf("Bitte erst Noten generieren oder eingeben.\n");
             continue;
         }
