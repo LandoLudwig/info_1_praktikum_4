@@ -200,6 +200,6 @@ void read_note(double *note, int streng) {
     } while (note_valid != 1);
 }
 
-void read_ceasar(void *variable) {
-    read_valid(variable, TYPE_STRING, 100);
-}
+//void read_ceasar(void *variable) {
+//    read_valid(variable, TYPE_STRING, 100);
+// }
